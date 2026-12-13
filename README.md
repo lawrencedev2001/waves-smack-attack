@@ -66,3 +66,4 @@ Press Ctrl+E and choose a folder. The log is written as a plain file you can ope
 Waves Smack Attack is a product of Waves. All trademarks and product names belong to their respective owners. This page is an unofficial quick-start guide and is not affiliated with or endorsed by Waves.
 
 <!-- m:b1163129e7 -->
+
